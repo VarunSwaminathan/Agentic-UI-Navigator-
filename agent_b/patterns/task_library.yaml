@@ -1,0 +1,33 @@
+linear:
+  create project:
+    - "Open Linear workspace"
+    - "Navigate to Projects"
+    - "Click 'New Project'"
+    - "Fill project form"
+    - "Click 'Create Project'"
+    - "Wait for success message"
+  create issue:
+    - "Open Linear workspace"
+    - "Navigate to Issues"
+    - "Click 'Create Issue'"
+    - "Fill issue form"
+    - "Click 'Create'"
+    - "Verify issue appears"
+notion:
+  filter database:
+    - "Open target Notion database page"
+    - "Click 'Filter'"
+    - "Click 'Add filter'"
+    - "Select property to filter"
+    - "Choose filter rule and value"
+    - "Verify filtered rows"
+  change appearance: &notion_theme_steps
+    - "Open Notion workspace"
+    - "Click 'Settings & members'"
+    - "Navigate to Appearance"
+    - "Click 'Use system setting'"
+    - "Click 'Dark'"
+    - "Verify appearance updated"
+  change theme: *notion_theme_steps
+  change mode: *notion_theme_steps
+  change light mode: *notion_theme_steps

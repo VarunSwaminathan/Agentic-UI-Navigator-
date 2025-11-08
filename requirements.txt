@@ -1,0 +1,7 @@
+playwright>=1.44.0
+spacy>=3.7.2
+opencv-python>=4.9.0
+pytesseract>=0.3.10
+sentence-transformers>=2.4.0
+ollama>=0.1.0
+pyyaml>=6.0.1

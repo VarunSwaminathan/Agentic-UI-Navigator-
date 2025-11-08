@@ -1,0 +1,9 @@
+linear:
+  base_url: "https://linear.app"
+  login_hint: "Use workspace login, prefers SSO; ensure 2FA ready."
+notion:
+  base_url: "https://www.notion.so"
+  login_hint: "Supports Google SSO; desktop app optional."
+github:
+  base_url: "https://github.com"
+  login_hint: "Patched for OTP via SMS or authenticator."

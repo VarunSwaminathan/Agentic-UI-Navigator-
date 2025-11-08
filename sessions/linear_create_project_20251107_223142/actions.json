@@ -1,0 +1,32 @@
+[
+  {
+    "step": "Open Linear workspace",
+    "status": "completed",
+    "index": 1
+  },
+  {
+    "step": "Navigate to Projects",
+    "status": "completed",
+    "index": 2
+  },
+  {
+    "step": "Click 'New Project'",
+    "status": "completed",
+    "index": 3
+  },
+  {
+    "step": "Fill Name: Q4 Roadmap",
+    "status": "completed",
+    "index": 4
+  },
+  {
+    "step": "Click 'Create Project'",
+    "status": "completed",
+    "index": 5
+  },
+  {
+    "step": "Wait for success message",
+    "status": "completed",
+    "index": 6
+  }
+]
